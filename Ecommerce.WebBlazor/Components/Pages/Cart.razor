@@ -1,0 +1,45 @@
+﻿@page "/cart/{ProductId:int}"
+@using Ecommerce.Model
+@inject HttpClient Http
+@inject IJSRuntime jsruntime
+<h3>Cart</h3>
+<form>
+    <div class="form-group mb-4">
+        <label for="customername">Customer Name</label>
+        <input type="text" class="form-control" id="customername" value="@orderModel.CustomerName"  />
+    </div>
+    <div class="form-group mb-4">
+        <label for="productname">Product Name</label>
+        <input type="text" class="form-control" id="productName" value="@productModel.name"  />
+    </div>
+    <div class="form-group mb-4">
+        <label for="Quantity">Quantity</label>
+        <input type="text" class="form-control" id="Quantity" value="@orderModel.Quantity"  />
+    </div>
+    <div>
+        <button type="button" class="btn btn-primary" @onclick="createOrder">Create order</button>
+    </div>
+</form>
+@code {
+    [Parameter]
+    public int ProductId { get; set; }  
+    public OrderModel orderModel { get; set; } = new OrderModel();
+    public ProductsModel productModel { get; set; } = new ProductsModel();
+
+
+    protected override async Task OnInitializedAsync()
+    {
+        orderModel.ProductId = ProductId;
+        productModel = await Http.GetFromJsonAsync<ProductsModel>($"https://localhost:7046/api/Product/{ProductId}");
+        await base.OnInitializedAsync();
+    }
+ 
+    protected async Task createOrder()
+    {
+        var res = await Http.PostAsJsonAsync<OrderModel>("https://localhost:7297/api/order", orderModel);
+        if (res.IsSuccessStatusCode)
+        {
+            await jsruntime.InvokeVoidAsync("alert", "Create order success");
+        }
+    }
+}

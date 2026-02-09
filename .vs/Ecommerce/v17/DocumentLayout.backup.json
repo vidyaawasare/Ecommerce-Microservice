@@ -1,0 +1,394 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\vidya\\Downloads\\2026-JobHunt\\.NET Core Project\\Ecommerce\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{64BE4439-FC8C-4E3D-94BD-703A49CF2B95}|Ecommerce.WebBlazor\\Ecommerce.WebBlazor.csproj|c:\\users\\vidya\\downloads\\2026-jobhunt\\.net core project\\ecommerce\\ecommerce.webblazor\\components\\pages\\cart.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{64BE4439-FC8C-4E3D-94BD-703A49CF2B95}|Ecommerce.WebBlazor\\Ecommerce.WebBlazor.csproj|solutionrelative:ecommerce.webblazor\\components\\pages\\cart.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A04432A4-72B7-4FE3-9A95-1A47E47BA893}|Ecommerce.ProductService\\Ecommerce.ProductService.csproj|c:\\users\\vidya\\downloads\\2026-jobhunt\\.net core project\\ecommerce\\ecommerce.productservice\\kafka\\kafkaconsumer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A04432A4-72B7-4FE3-9A95-1A47E47BA893}|Ecommerce.ProductService\\Ecommerce.ProductService.csproj|solutionrelative:ecommerce.productservice\\kafka\\kafkaconsumer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15639527-5E2B-41AE-977B-F0D28770DEAC}|Ecommerce.OrderService\\Ecommerce.OrderService.csproj|c:\\users\\vidya\\downloads\\2026-jobhunt\\.net core project\\ecommerce\\ecommerce.orderservice\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{15639527-5E2B-41AE-977B-F0D28770DEAC}|Ecommerce.OrderService\\Ecommerce.OrderService.csproj|solutionrelative:ecommerce.orderservice\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15639527-5E2B-41AE-977B-F0D28770DEAC}|Ecommerce.OrderService\\Ecommerce.OrderService.csproj|c:\\users\\vidya\\downloads\\2026-jobhunt\\.net core project\\ecommerce\\ecommerce.orderservice\\kafka\\kafkaproducer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{15639527-5E2B-41AE-977B-F0D28770DEAC}|Ecommerce.OrderService\\Ecommerce.OrderService.csproj|solutionrelative:ecommerce.orderservice\\kafka\\kafkaproducer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A04432A4-72B7-4FE3-9A95-1A47E47BA893}|Ecommerce.ProductService\\Ecommerce.ProductService.csproj|c:\\users\\vidya\\downloads\\2026-jobhunt\\.net core project\\ecommerce\\ecommerce.productservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A04432A4-72B7-4FE3-9A95-1A47E47BA893}|Ecommerce.ProductService\\Ecommerce.ProductService.csproj|solutionrelative:ecommerce.productservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15639527-5E2B-41AE-977B-F0D28770DEAC}|Ecommerce.OrderService\\Ecommerce.OrderService.csproj|c:\\users\\vidya\\downloads\\2026-jobhunt\\.net core project\\ecommerce\\ecommerce.orderservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{15639527-5E2B-41AE-977B-F0D28770DEAC}|Ecommerce.OrderService\\Ecommerce.OrderService.csproj|solutionrelative:ecommerce.orderservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{44D563CE-8EB2-499D-86A5-C0CF1676D4F7}|Ecommerce.AppHost\\Ecommerce.AppHost.csproj|c:\\users\\vidya\\downloads\\2026-jobhunt\\.net core project\\ecommerce\\ecommerce.apphost\\kafaka.yml||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{44D563CE-8EB2-499D-86A5-C0CF1676D4F7}|Ecommerce.AppHost\\Ecommerce.AppHost.csproj|solutionrelative:ecommerce.apphost\\kafaka.yml||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{44D563CE-8EB2-499D-86A5-C0CF1676D4F7}|Ecommerce.AppHost\\Ecommerce.AppHost.csproj|c:\\users\\vidya\\downloads\\2026-jobhunt\\.net core project\\ecommerce\\ecommerce.apphost\\ecommerce.apphost.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{44D563CE-8EB2-499D-86A5-C0CF1676D4F7}|Ecommerce.AppHost\\Ecommerce.AppHost.csproj|solutionrelative:ecommerce.apphost\\ecommerce.apphost.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64BE4439-FC8C-4E3D-94BD-703A49CF2B95}|Ecommerce.WebBlazor\\Ecommerce.WebBlazor.csproj|c:\\users\\vidya\\downloads\\2026-jobhunt\\.net core project\\ecommerce\\ecommerce.webblazor\\components\\pages\\orderlist.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{64BE4439-FC8C-4E3D-94BD-703A49CF2B95}|Ecommerce.WebBlazor\\Ecommerce.WebBlazor.csproj|solutionrelative:ecommerce.webblazor\\components\\pages\\orderlist.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64BE4439-FC8C-4E3D-94BD-703A49CF2B95}|Ecommerce.WebBlazor\\Ecommerce.WebBlazor.csproj|c:\\users\\vidya\\downloads\\2026-jobhunt\\.net core project\\ecommerce\\ecommerce.webblazor\\components\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{64BE4439-FC8C-4E3D-94BD-703A49CF2B95}|Ecommerce.WebBlazor\\Ecommerce.WebBlazor.csproj|solutionrelative:ecommerce.webblazor\\components\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64BE4439-FC8C-4E3D-94BD-703A49CF2B95}|Ecommerce.WebBlazor\\Ecommerce.WebBlazor.csproj|c:\\users\\vidya\\downloads\\2026-jobhunt\\.net core project\\ecommerce\\ecommerce.webblazor\\components\\pages\\productlist.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{64BE4439-FC8C-4E3D-94BD-703A49CF2B95}|Ecommerce.WebBlazor\\Ecommerce.WebBlazor.csproj|solutionrelative:ecommerce.webblazor\\components\\pages\\productlist.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15639527-5E2B-41AE-977B-F0D28770DEAC}|Ecommerce.OrderService\\Ecommerce.OrderService.csproj|c:\\users\\vidya\\downloads\\2026-jobhunt\\.net core project\\ecommerce\\ecommerce.orderservice\\data\\orderdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{15639527-5E2B-41AE-977B-F0D28770DEAC}|Ecommerce.OrderService\\Ecommerce.OrderService.csproj|solutionrelative:ecommerce.orderservice\\data\\orderdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A04432A4-72B7-4FE3-9A95-1A47E47BA893}|Ecommerce.ProductService\\Ecommerce.ProductService.csproj|c:\\users\\vidya\\downloads\\2026-jobhunt\\.net core project\\ecommerce\\ecommerce.productservice\\data\\productdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A04432A4-72B7-4FE3-9A95-1A47E47BA893}|Ecommerce.ProductService\\Ecommerce.ProductService.csproj|solutionrelative:ecommerce.productservice\\data\\productdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A04432A4-72B7-4FE3-9A95-1A47E47BA893}|Ecommerce.ProductService\\Ecommerce.ProductService.csproj|c:\\users\\vidya\\downloads\\2026-jobhunt\\.net core project\\ecommerce\\ecommerce.productservice\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A04432A4-72B7-4FE3-9A95-1A47E47BA893}|Ecommerce.ProductService\\Ecommerce.ProductService.csproj|solutionrelative:ecommerce.productservice\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{332CB2EC-958C-4700-882E-0691DD251ECB}|Ecommerce.Model\\Ecommerce.Model.csproj|c:\\users\\vidya\\downloads\\2026-jobhunt\\.net core project\\ecommerce\\ecommerce.model\\ordermodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{332CB2EC-958C-4700-882E-0691DD251ECB}|Ecommerce.Model\\Ecommerce.Model.csproj|solutionrelative:ecommerce.model\\ordermodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{332CB2EC-958C-4700-882E-0691DD251ECB}|Ecommerce.Model\\Ecommerce.Model.csproj|c:\\users\\vidya\\downloads\\2026-jobhunt\\.net core project\\ecommerce\\ecommerce.model\\productsmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{332CB2EC-958C-4700-882E-0691DD251ECB}|Ecommerce.Model\\Ecommerce.Model.csproj|solutionrelative:ecommerce.model\\productsmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64BE4439-FC8C-4E3D-94BD-703A49CF2B95}|Ecommerce.WebBlazor\\Ecommerce.WebBlazor.csproj|c:\\users\\vidya\\downloads\\2026-jobhunt\\.net core project\\ecommerce\\ecommerce.webblazor\\components\\pages\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{64BE4439-FC8C-4E3D-94BD-703A49CF2B95}|Ecommerce.WebBlazor\\Ecommerce.WebBlazor.csproj|solutionrelative:ecommerce.webblazor\\components\\pages\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64BE4439-FC8C-4E3D-94BD-703A49CF2B95}|Ecommerce.WebBlazor\\Ecommerce.WebBlazor.csproj|c:\\users\\vidya\\downloads\\2026-jobhunt\\.net core project\\ecommerce\\ecommerce.webblazor\\components\\pages\\weather.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{64BE4439-FC8C-4E3D-94BD-703A49CF2B95}|Ecommerce.WebBlazor\\Ecommerce.WebBlazor.csproj|solutionrelative:ecommerce.webblazor\\components\\pages\\weather.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64BE4439-FC8C-4E3D-94BD-703A49CF2B95}|Ecommerce.WebBlazor\\Ecommerce.WebBlazor.csproj|c:\\users\\vidya\\downloads\\2026-jobhunt\\.net core project\\ecommerce\\ecommerce.webblazor\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64BE4439-FC8C-4E3D-94BD-703A49CF2B95}|Ecommerce.WebBlazor\\Ecommerce.WebBlazor.csproj|solutionrelative:ecommerce.webblazor\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{44D563CE-8EB2-499D-86A5-C0CF1676D4F7}|Ecommerce.AppHost\\Ecommerce.AppHost.csproj|c:\\users\\vidya\\downloads\\2026-jobhunt\\.net core project\\ecommerce\\ecommerce.apphost\\apphost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{44D563CE-8EB2-499D-86A5-C0CF1676D4F7}|Ecommerce.AppHost\\Ecommerce.AppHost.csproj|solutionrelative:ecommerce.apphost\\apphost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15639527-5E2B-41AE-977B-F0D28770DEAC}|Ecommerce.OrderService\\Ecommerce.OrderService.csproj|c:\\users\\vidya\\downloads\\2026-jobhunt\\.net core project\\ecommerce\\ecommerce.orderservice\\ecommerce.orderservice.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{15639527-5E2B-41AE-977B-F0D28770DEAC}|Ecommerce.OrderService\\Ecommerce.OrderService.csproj|solutionrelative:ecommerce.orderservice\\ecommerce.orderservice.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{44D563CE-8EB2-499D-86A5-C0CF1676D4F7}|Ecommerce.AppHost\\Ecommerce.AppHost.csproj|c:\\users\\vidya\\downloads\\2026-jobhunt\\.net core project\\ecommerce\\ecommerce.apphost\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{44D563CE-8EB2-499D-86A5-C0CF1676D4F7}|Ecommerce.AppHost\\Ecommerce.AppHost.csproj|solutionrelative:ecommerce.apphost\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "KafkaConsumer.cs",
+              "DocumentMoniker": "C:\\Users\\vidya\\Downloads\\2026-JobHunt\\.NET Core Project\\Ecommerce\\Ecommerce.ProductService\\Kafka\\KafkaConsumer.cs",
+              "RelativeDocumentMoniker": "Ecommerce.ProductService\\Kafka\\KafkaConsumer.cs",
+              "ToolTip": "C:\\Users\\vidya\\Downloads\\2026-JobHunt\\.NET Core Project\\Ecommerce\\Ecommerce.ProductService\\Kafka\\KafkaConsumer.cs",
+              "RelativeToolTip": "Ecommerce.ProductService\\Kafka\\KafkaConsumer.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAuwBoAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-08T19:10:15.679Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "KafkaProducer.cs",
+              "DocumentMoniker": "C:\\Users\\vidya\\Downloads\\2026-JobHunt\\.NET Core Project\\Ecommerce\\Ecommerce.OrderService\\Kafka\\KafkaProducer.cs",
+              "RelativeDocumentMoniker": "Ecommerce.OrderService\\Kafka\\KafkaProducer.cs",
+              "ToolTip": "C:\\Users\\vidya\\Downloads\\2026-JobHunt\\.NET Core Project\\Ecommerce\\Ecommerce.OrderService\\Kafka\\KafkaProducer.cs",
+              "RelativeToolTip": "Ecommerce.OrderService\\Kafka\\KafkaProducer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-08T07:57:32.585Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\vidya\\Downloads\\2026-JobHunt\\.NET Core Project\\Ecommerce\\Ecommerce.OrderService\\Program.cs",
+              "RelativeDocumentMoniker": "Ecommerce.OrderService\\Program.cs",
+              "ToolTip": "C:\\Users\\vidya\\Downloads\\2026-JobHunt\\.NET Core Project\\Ecommerce\\Ecommerce.OrderService\\Program.cs",
+              "RelativeToolTip": "Ecommerce.OrderService\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-08T07:58:30.077Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "kafaka.yml",
+              "DocumentMoniker": "C:\\Users\\vidya\\Downloads\\2026-JobHunt\\.NET Core Project\\Ecommerce\\Ecommerce.AppHost\\kafaka.yml",
+              "RelativeDocumentMoniker": "Ecommerce.AppHost\\kafaka.yml",
+              "ToolTip": "C:\\Users\\vidya\\Downloads\\2026-JobHunt\\.NET Core Project\\Ecommerce\\Ecommerce.AppHost\\kafaka.yml",
+              "RelativeToolTip": "Ecommerce.AppHost\\kafaka.yml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003775|",
+              "WhenOpened": "2026-02-08T05:30:08.682Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ProductsModel.cs",
+              "DocumentMoniker": "C:\\Users\\vidya\\Downloads\\2026-JobHunt\\.NET Core Project\\Ecommerce\\Ecommerce.Model\\ProductsModel.cs",
+              "RelativeDocumentMoniker": "Ecommerce.Model\\ProductsModel.cs",
+              "ToolTip": "C:\\Users\\vidya\\Downloads\\2026-JobHunt\\.NET Core Project\\Ecommerce\\Ecommerce.Model\\ProductsModel.cs",
+              "RelativeToolTip": "Ecommerce.Model\\ProductsModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-08T00:02:54.469Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\vidya\\Downloads\\2026-JobHunt\\.NET Core Project\\Ecommerce\\Ecommerce.ProductService\\Program.cs",
+              "RelativeDocumentMoniker": "Ecommerce.ProductService\\Program.cs",
+              "ToolTip": "C:\\Users\\vidya\\Downloads\\2026-JobHunt\\.NET Core Project\\Ecommerce\\Ecommerce.ProductService\\Program.cs",
+              "RelativeToolTip": "Ecommerce.ProductService\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-08T00:39:05.955Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Cart.razor",
+              "DocumentMoniker": "C:\\Users\\vidya\\Downloads\\2026-JobHunt\\.NET Core Project\\Ecommerce\\Ecommerce.WebBlazor\\Components\\Pages\\Cart.razor",
+              "RelativeDocumentMoniker": "Ecommerce.WebBlazor\\Components\\Pages\\Cart.razor",
+              "ToolTip": "C:\\Users\\vidya\\Downloads\\2026-JobHunt\\.NET Core Project\\Ecommerce\\Ecommerce.WebBlazor\\Components\\Pages\\Cart.razor",
+              "RelativeToolTip": "Ecommerce.WebBlazor\\Components\\Pages\\Cart.razor",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAACMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-08T03:09:45.499Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "OrderController.cs",
+              "DocumentMoniker": "C:\\Users\\vidya\\Downloads\\2026-JobHunt\\.NET Core Project\\Ecommerce\\Ecommerce.OrderService\\Controllers\\OrderController.cs",
+              "RelativeDocumentMoniker": "Ecommerce.OrderService\\Controllers\\OrderController.cs",
+              "ToolTip": "C:\\Users\\vidya\\Downloads\\2026-JobHunt\\.NET Core Project\\Ecommerce\\Ecommerce.OrderService\\Controllers\\OrderController.cs",
+              "RelativeToolTip": "Ecommerce.OrderService\\Controllers\\OrderController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-08T19:38:36.097Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "C:\\Users\\vidya\\Downloads\\2026-JobHunt\\.NET Core Project\\Ecommerce\\Ecommerce.ProductService\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "Ecommerce.ProductService\\Controllers\\ProductController.cs",
+              "ToolTip": "C:\\Users\\vidya\\Downloads\\2026-JobHunt\\.NET Core Project\\Ecommerce\\Ecommerce.ProductService\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "Ecommerce.ProductService\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAADwvw8AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-08T02:35:49.783Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "OrderList.razor",
+              "DocumentMoniker": "C:\\Users\\vidya\\Downloads\\2026-JobHunt\\.NET Core Project\\Ecommerce\\Ecommerce.WebBlazor\\Components\\Pages\\OrderList.razor",
+              "RelativeDocumentMoniker": "Ecommerce.WebBlazor\\Components\\Pages\\OrderList.razor",
+              "ToolTip": "C:\\Users\\vidya\\Downloads\\2026-JobHunt\\.NET Core Project\\Ecommerce\\Ecommerce.WebBlazor\\Components\\Pages\\OrderList.razor",
+              "RelativeToolTip": "Ecommerce.WebBlazor\\Components\\Pages\\OrderList.razor",
+              "ViewState": "AgIAAAQAAAAAAAAAAABBwBMAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-08T05:09:42.304Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Ecommerce.AppHost.csproj",
+              "DocumentMoniker": "C:\\Users\\vidya\\Downloads\\2026-JobHunt\\.NET Core Project\\Ecommerce\\Ecommerce.AppHost\\Ecommerce.AppHost.csproj",
+              "RelativeDocumentMoniker": "Ecommerce.AppHost\\Ecommerce.AppHost.csproj",
+              "ToolTip": "C:\\Users\\vidya\\Downloads\\2026-JobHunt\\.NET Core Project\\Ecommerce\\Ecommerce.AppHost\\Ecommerce.AppHost.csproj",
+              "RelativeToolTip": "Ecommerce.AppHost\\Ecommerce.AppHost.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-08T00:08:43.695Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ProductList.razor",
+              "DocumentMoniker": "C:\\Users\\vidya\\Downloads\\2026-JobHunt\\.NET Core Project\\Ecommerce\\Ecommerce.WebBlazor\\Components\\Pages\\ProductList.razor",
+              "RelativeDocumentMoniker": "Ecommerce.WebBlazor\\Components\\Pages\\ProductList.razor",
+              "ToolTip": "C:\\Users\\vidya\\Downloads\\2026-JobHunt\\.NET Core Project\\Ecommerce\\Ecommerce.WebBlazor\\Components\\Pages\\ProductList.razor",
+              "RelativeToolTip": "Ecommerce.WebBlazor\\Components\\Pages\\ProductList.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-08T01:27:18.743Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ProductDBContext.cs",
+              "DocumentMoniker": "C:\\Users\\vidya\\Downloads\\2026-JobHunt\\.NET Core Project\\Ecommerce\\Ecommerce.ProductService\\Data\\ProductDBContext.cs",
+              "RelativeDocumentMoniker": "Ecommerce.ProductService\\Data\\ProductDBContext.cs",
+              "ToolTip": "C:\\Users\\vidya\\Downloads\\2026-JobHunt\\.NET Core Project\\Ecommerce\\Ecommerce.ProductService\\Data\\ProductDBContext.cs",
+              "RelativeToolTip": "Ecommerce.ProductService\\Data\\ProductDBContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-08T00:27:45.558Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "NavMenu.razor",
+              "DocumentMoniker": "C:\\Users\\vidya\\Downloads\\2026-JobHunt\\.NET Core Project\\Ecommerce\\Ecommerce.WebBlazor\\Components\\Layout\\NavMenu.razor",
+              "RelativeDocumentMoniker": "Ecommerce.WebBlazor\\Components\\Layout\\NavMenu.razor",
+              "ToolTip": "C:\\Users\\vidya\\Downloads\\2026-JobHunt\\.NET Core Project\\Ecommerce\\Ecommerce.WebBlazor\\Components\\Layout\\NavMenu.razor",
+              "RelativeToolTip": "Ecommerce.WebBlazor\\Components\\Layout\\NavMenu.razor",
+              "ViewState": "AgIAABUAAAAAAAAAAAAkwB0AAABdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-08T02:15:37.579Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "OrderDBContext.cs",
+              "DocumentMoniker": "C:\\Users\\vidya\\Downloads\\2026-JobHunt\\.NET Core Project\\Ecommerce\\Ecommerce.OrderService\\Data\\OrderDBContext.cs",
+              "RelativeDocumentMoniker": "Ecommerce.OrderService\\Data\\OrderDBContext.cs",
+              "ToolTip": "C:\\Users\\vidya\\Downloads\\2026-JobHunt\\.NET Core Project\\Ecommerce\\Ecommerce.OrderService\\Data\\OrderDBContext.cs",
+              "RelativeToolTip": "Ecommerce.OrderService\\Data\\OrderDBContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-08T04:00:11.254Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "OrderModel.cs",
+              "DocumentMoniker": "C:\\Users\\vidya\\Downloads\\2026-JobHunt\\.NET Core Project\\Ecommerce\\Ecommerce.Model\\OrderModel.cs",
+              "RelativeDocumentMoniker": "Ecommerce.Model\\OrderModel.cs",
+              "ToolTip": "C:\\Users\\vidya\\Downloads\\2026-JobHunt\\.NET Core Project\\Ecommerce\\Ecommerce.Model\\OrderModel.cs",
+              "RelativeToolTip": "Ecommerce.Model\\OrderModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-08T03:53:41.683Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Home.razor",
+              "DocumentMoniker": "C:\\Users\\vidya\\Downloads\\2026-JobHunt\\.NET Core Project\\Ecommerce\\Ecommerce.WebBlazor\\Components\\Pages\\Home.razor",
+              "RelativeDocumentMoniker": "Ecommerce.WebBlazor\\Components\\Pages\\Home.razor",
+              "ToolTip": "C:\\Users\\vidya\\Downloads\\2026-JobHunt\\.NET Core Project\\Ecommerce\\Ecommerce.WebBlazor\\Components\\Pages\\Home.razor",
+              "RelativeToolTip": "Ecommerce.WebBlazor\\Components\\Pages\\Home.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-08T03:23:26.691Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Weather.razor",
+              "DocumentMoniker": "C:\\Users\\vidya\\Downloads\\2026-JobHunt\\.NET Core Project\\Ecommerce\\Ecommerce.WebBlazor\\Components\\Pages\\Weather.razor",
+              "RelativeDocumentMoniker": "Ecommerce.WebBlazor\\Components\\Pages\\Weather.razor",
+              "ToolTip": "C:\\Users\\vidya\\Downloads\\2026-JobHunt\\.NET Core Project\\Ecommerce\\Ecommerce.WebBlazor\\Components\\Pages\\Weather.razor",
+              "RelativeToolTip": "Ecommerce.WebBlazor\\Components\\Pages\\Weather.razor",
+              "ViewState": "AgIAAAcAAAAAAAAAAABBwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-08T02:41:08.788Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "AppHost.cs",
+              "DocumentMoniker": "C:\\Users\\vidya\\Downloads\\2026-JobHunt\\.NET Core Project\\Ecommerce\\Ecommerce.AppHost\\AppHost.cs",
+              "RelativeDocumentMoniker": "Ecommerce.AppHost\\AppHost.cs",
+              "ToolTip": "C:\\Users\\vidya\\Downloads\\2026-JobHunt\\.NET Core Project\\Ecommerce\\Ecommerce.AppHost\\AppHost.cs",
+              "RelativeToolTip": "Ecommerce.AppHost\\AppHost.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-08T00:06:42.803Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\vidya\\Downloads\\2026-JobHunt\\.NET Core Project\\Ecommerce\\Ecommerce.WebBlazor\\Program.cs",
+              "RelativeDocumentMoniker": "Ecommerce.WebBlazor\\Program.cs",
+              "ToolTip": "C:\\Users\\vidya\\Downloads\\2026-JobHunt\\.NET Core Project\\Ecommerce\\Ecommerce.WebBlazor\\Program.cs",
+              "RelativeToolTip": "Ecommerce.WebBlazor\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-08T02:04:21.557Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Ecommerce.OrderService.csproj",
+              "DocumentMoniker": "C:\\Users\\vidya\\Downloads\\2026-JobHunt\\.NET Core Project\\Ecommerce\\Ecommerce.OrderService\\Ecommerce.OrderService.csproj",
+              "RelativeDocumentMoniker": "Ecommerce.OrderService\\Ecommerce.OrderService.csproj",
+              "ToolTip": "C:\\Users\\vidya\\Downloads\\2026-JobHunt\\.NET Core Project\\Ecommerce\\Ecommerce.OrderService\\Ecommerce.OrderService.csproj",
+              "RelativeToolTip": "Ecommerce.OrderService\\Ecommerce.OrderService.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-08T00:22:20.484Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\vidya\\Downloads\\2026-JobHunt\\.NET Core Project\\Ecommerce\\Ecommerce.AppHost\\appsettings.json",
+              "RelativeDocumentMoniker": "Ecommerce.AppHost\\appsettings.json",
+              "ToolTip": "C:\\Users\\vidya\\Downloads\\2026-JobHunt\\.NET Core Project\\Ecommerce\\Ecommerce.AppHost\\appsettings.json",
+              "RelativeToolTip": "Ecommerce.AppHost\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-08T00:08:55.285Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
